@@ -7,7 +7,6 @@
 
 > A comprehensive financial analysis platform for brokers to evaluate client portfolios and individual stocks using advanced mathematical models and AI-powered insights.
 
-![NextGen Market Analyzer Demo](https://via.placeholder.com/800x400/1f2937/ffffff?text=NextGen+Market+Analyzer+Dashboard)
 
 ## 🚀 Overview
 
